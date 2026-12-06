@@ -1,0 +1,8 @@
+[
+  {"mois":"Juillet","transferts":120,"bloques":14},
+  {"mois":"Aout","transferts":135,"bloques":10},
+  {"mois":"Septembre","transferts":150,"bloques":12},
+  {"mois":"Octobre","transferts":142,"bloques":8},
+  {"mois":"Novembre","transferts":160,"bloques":9},
+  {"mois":"Decembre","transferts":175,"bloques":7}
+]

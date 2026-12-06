@@ -1,0 +1,9 @@
+{
+  "id": "wl-rd-01",
+  "data_class": "S",
+  "country": "FR",
+  "provider": "ovhcloud",
+  "region": "fr-par",
+  "encryption": { "enabled": true, "keys": "group" },
+  "cross_border": { "enabled": false }
+}

@@ -1,0 +1,3 @@
+# Artefacts volumineux
+*.tmp
+.DS_Store

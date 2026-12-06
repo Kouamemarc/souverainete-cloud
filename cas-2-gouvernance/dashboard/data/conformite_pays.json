@@ -1,0 +1,17 @@
+[
+  {"pays":"France","code":"FR","conformite":98,"charges":20,"non_conformes":0},
+  {"pays":"Allemagne","code":"DE","conformite":97,"charges":15,"non_conformes":0},
+  {"pays":"Maroc","code":"MA","conformite":92,"charges":12,"non_conformes":1},
+  {"pays":"Cap-Vert","code":"CV","conformite":90,"charges":4,"non_conformes":0},
+  {"pays":"Cote d'Ivoire","code":"CI","conformite":90,"charges":18,"non_conformes":2},
+  {"pays":"Senegal","code":"SN","conformite":89,"charges":10,"non_conformes":1},
+  {"pays":"Benin","code":"BJ","conformite":91,"charges":8,"non_conformes":1},
+  {"pays":"Ghana","code":"GH","conformite":88,"charges":9,"non_conformes":1},
+  {"pays":"Togo","code":"TG","conformite":87,"charges":7,"non_conformes":1},
+  {"pays":"Burkina Faso","code":"BF","conformite":85,"charges":6,"non_conformes":1},
+  {"pays":"Guinee","code":"GN","conformite":81,"charges":5,"non_conformes":1},
+  {"pays":"Nigeria","code":"NG","conformite":82,"charges":16,"non_conformes":3},
+  {"pays":"Mali","code":"ML","conformite":80,"charges":5,"non_conformes":1},
+  {"pays":"Niger","code":"NE","conformite":79,"charges":5,"non_conformes":1},
+  {"pays":"Cameroun","code":"CM","conformite":78,"charges":6,"non_conformes":1}
+]

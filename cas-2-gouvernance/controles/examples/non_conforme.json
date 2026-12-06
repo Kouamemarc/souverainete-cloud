@@ -1,0 +1,9 @@
+{
+  "id": "wl-cli-ng",
+  "data_class": "P",
+  "country": "NG",
+  "provider": "aws",
+  "region": "eu-west-1",
+  "encryption": { "enabled": true, "keys": "provider" },
+  "cross_border": { "enabled": true, "instrument": "SCC", "destination": "FR" }
+}

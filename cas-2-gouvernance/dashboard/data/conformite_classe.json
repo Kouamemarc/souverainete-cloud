@@ -1,0 +1,6 @@
+[
+  {"classe":"S - Strategique","conformite":99,"charges":40},
+  {"classe":"P - Personnelle","conformite":86,"charges":120},
+  {"classe":"O - Operationnelle","conformite":93,"charges":90},
+  {"classe":"F - Financiere","conformite":88,"charges":30}
+]
